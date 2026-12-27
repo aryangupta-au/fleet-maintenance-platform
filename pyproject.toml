@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fleet-maintenance-platform"
+version = "1.0.0"
+description = "Fleet vehicles, servicing, compliance and running-cost platform (synthetic demo data)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Aryan Gupta" }]
+dependencies = []
+
+[project.scripts]
+fleet = "fleet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

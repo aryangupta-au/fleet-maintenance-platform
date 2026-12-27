@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" role="img" aria-label="Dashboard mockup with synthetic data">
+  <rect width="1100" height="640" fill="#f4f6f8"/>
+  <rect x="30" y="30" width="1040" height="580" rx="16" fill="#ffffff" stroke="#dde3e8"/>
+  <text x="60" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#17202a">Fleet Maintenance Platform</text>
+  <text x="60" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#5a6b7a">Synthetic demo data — not a real fleet</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="60" y="140" width="225" height="95" rx="12" fill="#eef5fb"/><text x="82" y="190" font-size="36" font-weight="700" fill="#0b3556">3</text><text x="82" y="218" font-size="16" fill="#5a6b7a">Active vehicles</text>
+    <rect x="305" y="140" width="225" height="95" rx="12" fill="#fff6dd"/><text x="327" y="190" font-size="36" font-weight="700" fill="#7a5b00">2</text><text x="327" y="218" font-size="16" fill="#5a6b7a">Open work orders</text>
+    <rect x="550" y="140" width="225" height="95" rx="12" fill="#fde3e3"/><text x="572" y="190" font-size="36" font-weight="700" fill="#8a1f1f">2</text><text x="572" y="218" font-size="16" fill="#5a6b7a">Open defects</text>
+    <rect x="795" y="140" width="245" height="95" rx="12" fill="#dff3e4"/><text x="817" y="190" font-size="36" font-weight="700" fill="#14532d">$1,618</text><text x="817" y="218" font-size="16" fill="#5a6b7a">Total running cost</text>
+    <text x="60" y="292" font-size="21" font-weight="700" fill="#17202a">Compliance alerts</text>
+    <rect x="60" y="310" width="980" height="46" rx="8" fill="#fde3e3"/><text x="80" y="339" font-size="17" fill="#8a1f1f">rego — FLT202 due 2025-12-30 (5 days left)</text>
+    <rect x="60" y="366" width="980" height="46" rx="8" fill="#fff6dd"/><text x="80" y="395" font-size="17" fill="#7a5b00">licence — Alex Sample due 2026-01-15 (21 days left)</text>
+    <text x="60" y="462" font-size="21" font-weight="700" fill="#17202a">Vehicles</text>
+    <g font-size="17" fill="#17202a">
+      <text x="60" y="500">FLT101 · 2022 Toyota Hilux · 84,500 km · Melbourne Depot</text>
+      <text x="60" y="536">FLT202 · 2021 Ford Transit · 112,300 km · Melbourne Depot</text>
+      <text x="60" y="572">FLT303 · 2020 Isuzu NPR · 168,900 km · Geelong Depot</text>
+    </g>
+  </g>
+</svg>

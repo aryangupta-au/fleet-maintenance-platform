@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+fleet.db
+*.db-journal
+node_modules/
+dashboard/dist/
+.env
+.DS_Store

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-label="Architecture diagram">
+  <rect width="1100" height="520" fill="#f4f6f8"/>
+  <text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#17202a">Architecture</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#17202a">
+    <rect x="40" y="90" width="300" height="90" rx="12" fill="#ffffff" stroke="#1463a5" stroke-width="2"/>
+    <text x="60" y="128" font-weight="700">React + TypeScript</text><text x="60" y="156">dashboard/</text>
+    <rect x="40" y="220" width="300" height="90" rx="12" fill="#ffffff" stroke="#1463a5" stroke-width="2"/>
+    <text x="60" y="258" font-weight="700">CLI</text><text x="60" y="286">python -m fleet</text>
+    <rect x="40" y="350" width="300" height="90" rx="12" fill="#ffffff" stroke="#1463a5" stroke-width="2"/>
+    <text x="60" y="388" font-weight="700">unittest suite</text><text x="60" y="416">tests/</text>
+    <rect x="430" y="150" width="300" height="220" rx="12" fill="#0b3556"/>
+    <text x="455" y="195" font-weight="700" fill="#ffffff">Service layer</text>
+    <text x="455" y="228" fill="#cfe6f7">vehicles · drivers · fuel</text>
+    <text x="455" y="256" fill="#cfe6f7">maintenance · work orders</text>
+    <text x="455" y="284" fill="#cfe6f7">parts · defects · compliance</text>
+    <text x="455" y="312" fill="#cfe6f7">analytics · import · reports</text>
+    <text x="455" y="340" fill="#ffd166">REST API (stdlib http)</text>
+    <rect x="820" y="150" width="240" height="220" rx="12" fill="#ffffff" stroke="#1463a5" stroke-width="2"/>
+    <text x="845" y="195" font-weight="700">SQLite</text>
+    <text x="845" y="228">sql/schema.sql</text>
+    <text x="845" y="256">sql/queries.sql</text>
+    <text x="845" y="284">audit_log</text>
+    <text x="845" y="312">foreign keys + indexes</text>
+  </g>
+  <g stroke="#1463a5" stroke-width="3" fill="none" marker-end="url(#a)">
+    <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0 0 L7 3 L0 6 Z" fill="#1463a5"/></marker></defs>
+    <path d="M340 135 H425"/><path d="M340 265 H425"/><path d="M340 395 H425"/>
+    <path d="M730 260 H815"/>
+  </g>
+</svg>

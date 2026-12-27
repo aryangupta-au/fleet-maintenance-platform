@@ -1,0 +1,5 @@
+registration,make,model,year,vehicle_type,odometer_km,rego_expiry,insurance_expiry,depot
+FLT101,Toyota,Hilux,2022,ute,84500,2026-02-14,2026-03-01,Melbourne Depot
+FLT202,Ford,Transit,2021,van,112300,2025-12-30,2026-01-20,Melbourne Depot
+FLT303,Isuzu,NPR,2020,truck,168900,2026-05-10,2026-05-10,Geelong Depot
+BAD ROW!,Unknown,Unknown,not-a-year,ute,0,2026-01-01,2026-01-01,Nowhere
